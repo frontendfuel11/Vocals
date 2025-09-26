@@ -5,12 +5,14 @@
      --color-heading:#3b3b3b;
      --color-subtext:#525252;
      --color-skin:#f5efe6;
+     --color-golden:#FFA600;
+     --color-blue:#010810;
      --color-darkSky:#6d94c5;
      --color-sky:#cbdced;
      --color-gray:#fafafa;
      /* fonts */
      --font-oswald:"Oswald" , "sans-serif";
-     --font-lato:"DM Mono", "monospace";
+     --font-DM:"DM Mono", "monospace";
 
 
 }

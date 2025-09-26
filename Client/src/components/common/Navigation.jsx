@@ -6,7 +6,7 @@ import Dropdown from "./Dropdown";
 
 const Navigation = () => {
   return (
-    <div className="h-20 w-full bg-white  flex items-center  justify-between px-10 font-lato">
+    <div className="h-20 w-full bg-white  flex items-center  justify-between px-10 font-DM">
       <div className="flex items-center gap-5 ">
         <h1 className="text-sky text-4xl uppercase">Ora</h1>
         <div className="flex items-center  gap-5 px-4 py-2 h-15 w-100 bg-gray rounded-xl">
